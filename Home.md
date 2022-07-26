@@ -1,4 +1,6 @@
-ABClient 2.34.5: [Загрузить](https://www30.zippyshare.com/v/yDglzNXW/file.html)
+ABClient 2.34.5: [Загрузить](https://www80.zippyshare.com/v/1Aolai07/file.html)
+
+7/26/2022 - ссылка на скачку 2.34.5 умерла; обновил - Мурад 
 
 11/17/2021 - ссылка на скачку 2.34.5 умерла; обновил - Мурад 
 
